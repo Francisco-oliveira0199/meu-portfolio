@@ -1,0 +1,16 @@
+PORTFÓLIO — FRANCISCO OLIVEIRA
+
+Como visualizar:
+1. Extraia a pasta portfolio_inicial.
+2. Abra o arquivo index.html em um navegador.
+
+Arquivos:
+- index.html: estrutura e conteúdo do portfólio.
+- style.css: estilos e responsividade.
+
+Atualizações desta versão:
+- Preservada a identidade visual do ZIP de referência (tema escuro, tipografia DM Sans/DM Mono e cards de projetos).
+- Conteúdo atualizado com as tecnologias HTML, CSS, JavaScript, Figma, Claude, ChatGPT e Lovable.
+- Projeto experimental CoachTeemo adicionado com link para https://perchance.org/qfshunagh9.
+- E-mail de contato atualizado para Daschaggasf@gmsil.com.
+- Links de redes sociais mantidos.

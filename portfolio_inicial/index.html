@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfólio de Francisco Oliveira, desenvolvedor frontend. Projetos, habilidades e contato.">
+  <title>Francisco Oliveira — Desenvolvedor Frontend</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+    /* Imagens dos cards de projetos */
+    .project-image {
+      width: 100%;
+      height: 190px;
+      overflow: hidden;
+      border-radius: 10px;
+      margin-bottom: 18px;
+      background: #171717;
+    }
+
+    .project-image img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      transition: transform 0.35s ease;
+    }
+
+    .project-card:hover .project-image img {
+      transform: scale(1.05);
+    }
+  </style>
+
+</head>
+<body>
+  <!-- HEADER / NAVEGAÇÃO -->
+  <header class="site-header">
+    <div class="container header-content">
+      <a class="brand" href="#inicio" aria-label="Página inicial">
+        <span class="brand-mark">›_</span>
+        <span>francisco.dev</span>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="main-nav" aria-label="Navegação principal">
+        <a href="#projetos">Projetos</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#stack">Stack</a>
+        <a class="nav-contact" href="#contato">Vamos conversar <span>↗</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO / APRESENTAÇÃO -->
+    <section class="hero section-shell" id="inicio">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">PORTFÓLIO / DESENVOLVEDOR FRONTEND</p>
+          <h1>Francisco Oliveira.<br>Interfaces com<br>identidade própria.</h1>
+          <p class="hero-description">
+            Transformo ideias em experiências reais,<br class="desktop-break">
+            acessíveis e feitas para pessoas. Do primeiro commit ao deploy.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#projetos">Explorar projetos <span>↓</span></a>
+            <a class="button button-secondary" href="https://github.com/Francisco-oliveira01992" target="_blank" rel="noreferrer">GitHub <span>↗</span></a>
+          </div>
+          <div class="hero-steps" aria-label="Etapas de trabalho">
+            <span>01 / CRIAR</span><span>02 / EVOLUIR</span><span>03 / PUBLICAR</span>
+          </div>
+        </div>
+
+        <div class="code-window" aria-label="Apresentação em formato de código">
+          <div class="window-top">
+            <div class="window-dots"><i></i><i></i><i></i></div>
+            <span>player.config.ts</span>
+          </div>
+          <div class="code-content">
+            <div><span class="line-number">01</span><code><span class="code-purple">const</span> developer = {</code></div>
+            <div><span class="line-number">02</span><code>&nbsp; name: <span class="code-string">"Francisco Oliveira"</span>,</code></div>
+            <div><span class="line-number">03</span><code>&nbsp; role: <span class="code-string">"Frontend Developer"</span>,</code></div>
+            <div><span class="line-number">04</span><code>&nbsp; focus: [</code></div>
+            <div><span class="line-number">05</span><code>&nbsp;&nbsp;&nbsp; <span class="code-green">"boas experiências"</span>,</code></div>
+            <div><span class="line-number">06</span><code>&nbsp;&nbsp;&nbsp; <span class="code-green">"soluções praticas"</span></code></div>
+            <div><span class="line-number">07</span><code>&nbsp; ],</code></div>
+            <div><span class="line-number">08</span><code>&nbsp; mindset: <span class="code-string">"sempre evoluindo"</span></code></div>
+            <div><span class="line-number">09</span><code>};</code></div>
+          </div>
+          <div class="code-status"><span>›</span> pronto para o próximo desafio</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- STACK / TECNOLOGIAS -->
+    <section class="stack-strip" id="stack">
+      <div class="container stack-content">
+        <div class="stack-heading">
+          <p class="eyebrow">MEU TREINAMENTO</p>
+          <h2>Tecnologias que uso</h2>
+        </div>
+        <div class="stack-list">
+          <span>HTML</span><span>CSS</span><span>JavaScript</span>
+          <span>Figma</span><span>Claude</span><span>ChatGPT</span>
+          <span>Lovable</span><span>Git &amp; GitHub</span><span>Vercel</span><span>Node.js</span><span>Next.js</span><span>React</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJETOS / PORTFÓLIO -->
+    <section class="projects section-shell" id="projetos">
+      <div class="container">
+        <div class="section-heading projects-heading">
+          <div>
+            <p class="eyebrow">01 / PROJETOS SELECIONADOS</p>
+            <h2>Ideias que viraram realidade.</h2>
+            <p>Uma seleção de interfaces, ferramentas e experimentos. Explore cada projeto e acompanhe sua evolução.</p>
+          </div>
+          <span class="section-note">5 PROJETOS / EM CONSTANTE EVOLUÇÃO ↗</span>
+        </div>
+
+        <div class="project-grid">
+
+          <article class="project-card project-green">
+            <div class="project-image">
+              <img src="./imagens/formulario-lol.png" alt="Imagem do projeto Analisador de Partidas" loading="lazy">
+            </div>
+            <div class="project-info"><p class="project-type">01 / FERRAMENTA WEB</p><h3>Analisador de Partidas</h3>
+              <p>Ferramenta voltada à análise de partidas de League of Legends e à organização de informações (ainda em desenvolvimento).</p>
+              <div class="project-tags"><span>HTML5</span><span>CSS3</span><span>JavaScript</span></div>
+              <div class="project-link-row"><a href="https://formulario-partidas-lol.vercel.app/" target="_blank" rel="noreferrer">Ver projeto ↗</a><span>formulario-partidas-lol.vercel.app</span></div>
+            </div>
+          </article>
+          <article class="project-card project-purple">
+            <div class="project-image">
+              <img src="./imagens/wildclash.png" alt="Imagem do projeto Wild Clash" loading="lazy">
+            </div>
+            <div class="project-info"><p class="project-type">02 / SITE DE ESPORTS</p><h3>Wild Clash</h3>
+              <p>Site de apresentação de um projeto competitivo de Wild Rift, com identidade visual de e-sports (Parado).</p>
+              <div class="project-tags"><span>HTML5</span><span>CSS3</span><span>JavaScript</span></div>
+              <div class="project-link-row"><a href="https://wc-site-eosin.vercel.app/" target="_blank" rel="noreferrer">Ver projeto ↗</a><span>wc-site-eosin.vercel.app</span></div>
+            </div>
+          </article>
+          <article class="project-card project-blue">
+            <div class="project-image">
+              <img src="./imagens/RESTAURANTE-MODELO.png" alt="Imagem do projeto Restaurante Modelo" loading="lazy">
+            </div>
+            <div class="project-info"><p class="project-type">03 / DELIVERY ONLINE</p><h3>Restaurante Modelo</h3>
+              <p>Interface de delivery online para restaurante, com apresentação de produtos e experiência de pedido (ainda em desenvolvimento).</p>
+              <div class="project-tags"><span>HTML5</span><span>CSS3</span><span>JavaScript</span></div>
+              <div class="project-link-row"><a href="https://restauranete-modelo.vercel.app/" target="_blank" rel="noreferrer">Ver projeto ↗</a><span>restauranete-modelo.vercel.app</span></div>
+            </div>
+          </article>
+          <article class="project-card project-orange">
+            <div class="project-image">
+              <img src="./imagens/IMG_20261217_173719.jpg" alt="Imagem do projeto CoachTeemo" loading="lazy">
+            </div>
+            <div class="project-info"><p class="project-type">04 / INTELIGÊNCIA ARTIFICIAL</p><h3>CoachTeemo</h3>
+              <p>Projeto experimental de IA para um coach treinado de Wild Rift, em fase de testes de treinamento com IA e aplicação de chatbot em jogos eletrônicos.</p>
+              <div class="project-tags"><span>IA</span><span>Chatbot</span><span>Wild Rift</span><span>Treinamento</span></div>
+              <div class="project-link-row"><a href="https://perchance.org/qfshunagh9" target="_blank" rel="noopener noreferrer">Testar CoachTeemo ↗</a><span>perchance.org / qfshunagh9</span></div>
+            </div>
+          </article>
+
+          <article class="project-card project-green">
+            <div class="project-image">
+              <img src="./imagens/pokemon-listagem.png" alt="Imagem do projeto Pokédex" loading="lazy">
+            </div>
+            <div class="project-info"><p class="project-type">05 / APLICAÇÃO WEB</p><h3>Pokédex</h3>
+              <p>Aplicação de listagem de Pokémon, com foco na apresentação de informações em interface web usando front-end (Finalizado).</p>
+              <div class="project-tags"><span>HTML5</span><span>CSS3</span><span>JavaScript</span></div>
+              <div class="project-link-row"><a href="https://projeto-listagem-pokemon-rouge.vercel.app/" target="_blank" rel="noreferrer">Ver projeto ↗</a><span>projeto-listagem-pokemon-rouge.vercel.app</span></div>
+            </div>
+          </article>
+        </div>
+        <p class="demo-note"><span>PROJETOS</span> Projetos publicados do portfólio.</p>
+      </div>
+    </section>
+
+    <!-- PROCESSO / COMO EU TRABALHO -->
+    <section class="process section-shell">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">03 / COMO EU TRABALHO</p>
+          <h2>Do desafio ao deploy.</h2>
+        </div>
+        <div class="process-grid">
+          <article><p class="process-number">01 /</p><div><h3>Entender a missão</h3><p>Contexto, objetivos e uma direção clara.</p></div></article>
+          <article><p class="process-number">02 /</p><div><h3>Construir a solução</h3><p>Interfaces cuidadosas e boas práticas.</p></div></article>
+          <article><p class="process-number">03 /</p><div><h3>Colocar no ar</h3><p>Revisão, ajustes e publicação na Vercel.</p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SOBRE / PERFIL -->
+    <section class="about section-shell" id="sobre">
+      <div class="container about-grid">
+        <div class="about-copy">
+          <p class="eyebrow">02 / QUEM ESTÁ NO CONTROLE</p>
+          <h2>Curiosidade de player.<br>Mentalidade de dev.</h2>
+          <p>Sou <strong>Francisco Oliveira</strong>, desenvolvedor frontend interessado em criar interfaces interativas, responsivas e funcionais.</p>
+          <p>Vejo cada projeto como uma nova missão: entender o problema, construir com atenção aos detalhes e evoluir a cada entrega. Aqui, o aprendizado contínuo faz parte do jogo.</p>
+          <div class="about-meta"><span>BRASIL</span><i>/</i><span>REMOTO</span><i>/</i><span>SEMPRE APRENDENDO</span></div>
+        </div>
+        <aside class="player-card">
+          <div class="player-card-top"><span>PLAYER 01</span><span>PERFIL DO DESENVOLVEDOR</span></div>
+          <h3>Meu jeito de construir</h3>
+          <ol>
+            <li><b>01</b><div><strong>Interfaces que fazem sentido</strong><p>Usabilidade e atenção aos detalhes.</p></div></li>
+            <li><b>02</b><div><strong>Estrutura antes do atalho</strong><p>Organização para crescer com o projeto.</p></div></li>
+            <li><b>03</b><div><strong>Evolução a cada commit</strong><p>Aprender, testar e melhorar sempre.</p></div></li>
+          </ol>
+        </aside>
+      </div>
+    </section>
+
+    <!-- CONTATO / CTA -->
+    <section class="contact-section" id="contato">
+      <div class="container">
+        <div class="contact-card">
+          <div class="contact-copy">
+            <p class="eyebrow">PRÓXIMA MISSÃO / VAMOS CONSTRUIR JUNTOS</p>
+            <h2>Seu próximo projeto<br>pode começar aqui.</h2>
+            <p>Tem uma ideia ou oportunidade? Vamos conversar.</p>
+          </div>
+          <div class="contact-actions">
+            <a class="button contact-button" href="mailto:Daschaggasf@gmsil.com">Vamos conversar <span>↗</span></a>
+            <a class="contact-email" href="mailto:Daschaggasf@gmsil.com">Daschaggasf@gmsil.com</a>
+            <div class="social-links" aria-label="Redes sociais">
+              <a class="social-link" href="https://w.app/francisco_oliveira" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" title="WhatsApp">
+                <svg viewBox="0 0 24 24" role="img" aria-hidden="true" focusable="false">
+                  <path d="M20.52 3.48A11.86 11.86 0 0 0 12.08 0C5.5 0 .15 5.35.15 11.93c0 2.1.55 4.15 1.6 5.96L.05 24l6.26-1.64a11.9 11.9 0 0 0 5.77 1.47h.01c6.58 0 11.93-5.35 11.93-11.93 0-3.19-1.24-6.19-3.5-8.42ZM12.09 21.8h-.01a9.9 9.9 0 0 1-5.04-1.38l-.36-.21-3.72.98.99-3.63-.24-.37a9.86 9.86 0 0 1-1.52-5.26c0-5.47 4.45-9.92 9.92-9.92a9.86 9.86 0 0 1 7.02 2.91 9.86 9.86 0 0 1 2.9 7.02c0 5.47-4.45 9.92-9.94 9.92Zm5.45-7.43c-.3-.15-1.77-.87-2.04-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.27-.47-2.42-1.5-.9-.8-1.5-1.78-1.68-2.08-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.08-.79.37-.27.3-1.04 1.02-1.04 2.49s1.07 2.89 1.22 3.09c.15.2 2.1 3.2 5.08 4.49.71.31 1.27.5 1.7.64.71.23 1.36.2 1.87.12.57-.08 1.77-.72 2.02-1.42.25-.7.25-1.3.17-1.42-.07-.13-.27-.2-.57-.35Z"/>
+                </svg>
+              </a>
+              <a class="social-link" href="https://www.instagram.com/francisco.oliveira.gt?igsh=MW1xdWI2eXZ1cHI4Zw==" target="_blank" rel="noopener noreferrer" aria-label="Instagram" title="Instagram">
+                <svg viewBox="0 0 24 24" role="img" aria-hidden="true" focusable="false">
+                  <rect x="3" y="3" width="18" height="18" rx="5"/>
+                  <circle cx="12" cy="12" r="4"/>
+                  <circle class="social-icon-dot" cx="17.5" cy="6.5" r="1"/>
+                </svg>
+              </a>
+              <a class="social-link" href="https://www.linkedin.com/in/francisco-das-chagas-oliveira-dos-santos-61bb56262/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn">
+                <svg viewBox="0 0 24 24" role="img" aria-hidden="true" focusable="false">
+                  <path d="M5.2 8.6a1.8 1.8 0 1 0 0-3.6 1.8 1.8 0 0 0 0 3.6ZM3.7 10h3v10h-3zM9 10h2.9v1.4h.04c.4-.76 1.38-1.56 2.84-1.56 3.04 0 3.6 2 3.6 4.6V20h-3v-4.92c0-1.17-.02-2.67-1.63-2.67-1.63 0-1.88 1.27-1.88 2.58V20H9z"/>
+                </svg>
+              </a>
+              <a class="social-link" href="https://github.com/Francisco-oliveira01992" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub">
+                <svg viewBox="0 0 24 24" role="img" aria-hidden="true" focusable="false">
+                  <path d="M12 .9a11.1 11.1 0 0 0-3.51 21.63c.56.1.76-.24.76-.54v-2.1c-3.1.67-3.76-1.32-3.76-1.32-.51-1.3-1.24-1.65-1.24-1.65-1.01-.69.08-.68.08-.68 1.12.08 1.71 1.15 1.71 1.15.99 1.7 2.6 1.21 3.23.92.1-.72.39-1.21.7-1.49-2.48-.28-5.09-1.24-5.09-5.52 0-1.22.44-2.22 1.15-3-.12-.28-.5-1.42.11-2.96 0 0 .94-.3 3.05 1.14a10.6 10.6 0 0 1 5.55 0c2.11-1.44 3.05-1.14 3.05-1.14.61 1.54.23 2.68.11 2.96.72.78 1.15 1.78 1.15 3 0 4.29-2.61 5.23-5.1 5.51.4.35.75 1.03.75 2.08v3.1c0 .3.2.65.77.54A11.1 11.1 0 0 0 12 .9Z"/>
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <a class="footer-brand" href="#inicio">francisco.dev</a>
+      <p>FEITO COM CAFÉ, FOCO E ALGUNS CHECKPOINTS.</p>
+      <span>© 2026 FRANCISCO OLIVEIRA</span>
+    </div>
+  </footer>
+
+  <script>
+    // Menu compacto para telas menores
+    const menuToggle = document.querySelector(".menu-toggle");
+    const mainNav = document.querySelector(".main-nav");
+
+    menuToggle.addEventListener("click", () => {
+      const isOpen = mainNav.classList.toggle("is-open");
+      menuToggle.setAttribute("aria-expanded", String(isOpen));
+    });
+
+    mainNav.querySelectorAll("a").forEach((link) => {
+      link.addEventListener("click", () => {
+        mainNav.classList.remove("is-open");
+        menuToggle.setAttribute("aria-expanded", "false");
+      });
+    });
+  </script>
+</body>
+</html>
